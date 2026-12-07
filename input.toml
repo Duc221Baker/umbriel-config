@@ -3,8 +3,7 @@ middle_click_paste = false
 client_window_drag = false
 
 [input.keyboard]
-numlock_toggle = true
-options = "caps:ctrl_modifier"
+layout = "us"
 repeat_rate = 25
 repeat_delay = 600
 track_layout = "global"
@@ -24,7 +23,6 @@ left_handed = false
 [input.touchpad]
 enabled = true
 tap = true
-tap_and_drag = true
 drag_lock = "off"
 natural_scroll = true
 left_handed = false

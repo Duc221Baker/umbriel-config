@@ -20,7 +20,8 @@
 # ==============================================================================
 # Apps
 "Mod+T" = { action = "spawn kitty", repeat = false }
-"Mod+X" = { action = "spawn luciole", repeat = false }
+"Mod+X" = { action = "spawn dolphin", repeat = false }
+"Ctrl+Alt+Shift+Super+E" = { action = "spawn dolphin", repeat = false }
 "Mod+K" = { action = "window-close", repeat = false }
 "Mod+B" = { action = "spawn firefox", repeat = false }
 "Mod+C" = { action = "spawn chromium", repeat = false }
@@ -35,6 +36,7 @@
 "Mod+Space" = "spawn noctalia msg panel-toggle launcher"
 "Mod+Ctrl+S" = "spawn noctalia msg panel-toggle control-center"
 "Mod+Ctrl+Comma" = "spawn noctalia msg settings-toggle"
+"Mod+Ctrl+K" = "spawn noctalia msg desktop-widgets-toggle-edit"
 # ==============================================================================
 # Media, Brightness, Session controls
 "XF86AudioRaiseVolume" = { action = "spawn noctalia msg volume-up", allow_when_locked = true }
@@ -78,12 +80,13 @@
 "Mod+P" = { action = "window-toggle-pinned", repeat = false }
 "Mod+F" = { action = "window-toggle-maximize", repeat = false }
 "Mod+Shift+F" = { action = "window-toggle-fullscreen", repeat = false }
+"Ctrl+Alt+Shift+Super+F" = { action = "window-toggle-fullscreen", repeat = false }
 "Mod+Minus" = "window-modify-primary-extent -0.05"
 "Mod+Equal" = "window-modify-primary-extent +0.05"
 # ==============================================================================
 # Screenshot
-"Print" = { action = "spawn noctalia msg screenshot-region --copy-to-clipboard", repeat = false }
-"Alt+Print" = { action = "spawn noctalia msg screenshot-region --annotate --copy-to-clipboard", repeat = false }
+"Print" = { action = "spawn noctalia msg screenshot-region --no-annotate --copy-to-clipboard --remember-last-region", repeat = false }
+"Alt+Print" = { action = "spawn noctalia msg screenshot-region --copy-to-clipboard --remember-last-region", repeat = false }
 # ==============================================================================
 # Hot corners
 [hot_corners.top_left]
