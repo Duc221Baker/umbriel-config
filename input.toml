@@ -31,5 +31,5 @@ sensitivity = 1.0
 scroll_factor = 1.0
 disable_while_typing = true
 scroll_method = "two_finger"
-click_method = "button_areas"
+click_method = "clickfinger"
 tap_button_map = "left_right_middle"
