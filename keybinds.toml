@@ -9,34 +9,41 @@
 "Mod+4" = "workspace-switch 7"
 "Mod+5" = "workspace-switch 8"
 
-"Mod+Shift+Q" = "window-move-to-workspace 1"
-"Mod+Shift+W" = "window-move-to-workspace 2"
-"Mod+Shift+E" = "window-move-to-workspace 3"
-"Mod+Shift+1" = "window-move-to-workspace 4"
-"Mod+Shift+2" = "window-move-to-workspace 5"
-"Mod+Shift+3" = "window-move-to-workspace 6"
-"Mod+Shift+4" = "window-move-to-workspace 7"
-"Mod+Shift+5" = "window-move-to-workspace 8"
+"Mod+Shift+Q" = "column-move-to-workspace 1"
+"Mod+Shift+W" = "column-move-to-workspace 2"
+"Mod+Shift+E" = "column-move-to-workspace 3"
+"Mod+Shift+1" = "column-move-to-workspace 4"
+"Mod+Shift+2" = "column-move-to-workspace 5"
+"Mod+Shift+3" = "column-move-to-workspace 6"
+"Mod+Shift+4" = "column-move-to-workspace 7"
+"Mod+Shift+5" = "column-move-to-workspace 8"
+
 # ==============================================================================
 # Apps
 "Mod+T" = { action = "spawn kitty", repeat = false }
-"Mod+X" = { action = "spawn dolphin", repeat = false }
-"Ctrl+Alt+Shift+Super+E" = { action = "spawn dolphin", repeat = false }
-"Mod+K" = { action = "window-close", repeat = false }
-"Mod+B" = { action = "spawn firefox", repeat = false }
-"Mod+C" = { action = "spawn chromium", repeat = false }
-"Mod+N" = { action = "spawn kate", repeat = false }
+"Ctrl+Alt+Shift+Super+B" = { action = "spawn foliate", repeat = false }
+"Ctrl+Alt+Shift+Super+C" = { action = "spawn chromium", repeat = false }
+"Ctrl+Alt+Shift+Super+D" = { action = "spawn dolphin", repeat = false }
+"Ctrl+Alt+Shift+Super+F" = { action = "spawn firefox", repeat = false }
+"Ctrl+Alt+Shift+Super+K" = { action = "spawn kate", repeat = false }
+"Ctrl+Alt+Shift+Super+O" = { action = "spawn flatpak run com.obsproject.Studio", repeat = false }
+"Ctrl+Alt+Shift+Super+T" = { action = "spawn Telegram", repeat = false }
+
+# ==============================================================================
+# Window & System actions
+"Mod+C" = { action = "window-close", repeat = false }
 "Mod+O" = { action = "overview-toggle", repeat = false }
 "Mod+Shift+Escape" = { action = "shortcuts-inhibit-toggle", allow_when_inhibited = true, repeat = false }
-# ==============================================================================
-# Clipboard
-"Mod+V" = "spawn noctalia msg panel-toggle clipboard"
+
 # ==============================================================================
 # Noctalia
-"Mod+Space" = "spawn noctalia msg panel-toggle launcher"
-"Mod+Ctrl+S" = "spawn noctalia msg panel-toggle control-center"
-"Mod+Ctrl+Comma" = "spawn noctalia msg settings-toggle"
-"Mod+Ctrl+K" = "spawn noctalia msg desktop-widgets-toggle-edit"
+"Mod+V" = { action = "spawn noctalia msg panel-toggle clipboard", repeat = false }
+"Mod+Space" = { action = "spawn noctalia msg panel-toggle launcher", repeat = false }
+"Mod+Ctrl+S" = { action = "spawn noctalia msg panel-toggle control-center", repeat = false }
+"Mod+Ctrl+Comma" = { action = "spawn noctalia msg settings-toggle", repeat = false }
+"Mod+Ctrl+K" = { action = "spawn noctalia msg desktop-widgets-toggle-edit", repeat = false }
+"Mod+U" = { action = "spawn noctalia msg panel-toggle session", repeat = false }
+
 # ==============================================================================
 # Media, Brightness, Session controls
 "XF86AudioRaiseVolume" = { action = "spawn noctalia msg volume-up", allow_when_locked = true }
@@ -49,44 +56,60 @@
 "XF86MonBrightnessUp" = { action = "spawn noctalia msg brightness-up", allow_when_locked = true }
 "XF86MonBrightnessDown" = { action = "spawn noctalia msg brightness-down", allow_when_locked = true }
 
-"XF86PowerOff" = { action = "spawn noctalia msg session lock-and-suspend", allow_when_locked = true }
-"Mod+Ctrl+P" = {action = "spawn noctalia msg dpms-off", allow_when_locked = true }
-"Mod+Ctrl+L" = { action = "spawn noctalia msg session lock && noctalia msg dpms-off", allow_when_locked = true }
-"Mod+U" = "spawn noctalia msg panel-toggle session"
+"XF86PowerOff" = { action = "spawn noctalia msg session lock-and-suspend", allow_when_locked = true, repeat = false }
+"Mod+Ctrl+P" = { action = "spawn noctalia msg dpms-off", allow_when_locked = true, repeat = false }
+"Mod+Ctrl+L" = { action = "spawn noctalia msg session lock && noctalia msg dpms-off", allow_when_locked = true, repeat = false }
+
 # ==============================================================================
 # Focus and movement
-"Mod+A" = "window-focus-previous"
-"Mod+D" = "window-focus-next"
+"Mod+H" = "window-focus-left"
+"Mod+J" = "window-focus-down"
+"Mod+K" = "window-focus-up"
+"Mod+L" = "window-focus-right"
 
 "Mod+Left" = "window-focus-left"
 "Mod+Down" = "window-focus-down"
 "Mod+Up" = "window-focus-up"
 "Mod+Right" = "window-focus-right"
 
-"Mod+H" = "window-focus-left"
-"Mod+L" = "window-focus-right"
+"Mod+Shift+H" = "column-move-left"
+"Mod+Shift+J" = "window-move-down"
+"Mod+Shift+K" = "window-move-up"
+"Mod+Shift+L" = "column-move-right"
 
 "Mod+Shift+Left" = "column-move-left"
 "Mod+Shift+Down" = "window-move-down"
 "Mod+Shift+Up" = "window-move-up"
 "Mod+Shift+Right" = "column-move-right"
 
-"Mod+WheelUp" = "window-focus-left"
-"Mod+WheelDown" = "window-focus-right"
+# Consume / Expel
+"Mod+bracketleft" = "window-consume-or-expel-left"
+"Mod+bracketright" = "window-consume-or-expel-right"
+"Mod+Comma" = "window-consume-from-right"
+"Mod+Period" = "window-consume-or-expel-right"
+
+# Mouse Wheel
+"Mod+WheelUp" = { action = "window-focus-left", cooldown_ms = 150 }
+"Mod+WheelDown" = { action = "window-focus-right", cooldown_ms = 150 }
+
 # ==============================================================================
 # Window state and layout
 "Mod+Shift+V" = { action = "window-toggle-floating", repeat = false }
 "Mod+Ctrl+V" = { action = "window-focus-switch-floating", repeat = false }
-"Mod+P" = { action = "window-toggle-pinned", repeat = false }
+
 "Mod+F" = { action = "window-toggle-maximize", repeat = false }
 "Mod+Shift+F" = { action = "window-toggle-fullscreen", repeat = false }
-"Ctrl+Alt+Shift+Super+F" = { action = "window-toggle-fullscreen", repeat = false }
+
+"Mod+R" = "window-cycle-primary-extent"
+"Mod+Shift+R" = "window-cycle-primary-extent-back"
 "Mod+Minus" = "window-modify-primary-extent -0.05"
 "Mod+Equal" = "window-modify-primary-extent +0.05"
+
 # ==============================================================================
 # Screenshot
 "Print" = { action = "spawn noctalia msg screenshot-region --no-annotate --copy-to-clipboard --remember-last-region", repeat = false }
 "Alt+Print" = { action = "spawn noctalia msg screenshot-region --copy-to-clipboard --remember-last-region", repeat = false }
+
 # ==============================================================================
 # Hot corners
 [hot_corners.top_left]
