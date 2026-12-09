@@ -15,7 +15,7 @@ follows_mouse_max_scroll = 0.5
 [input.mouse]
 sensitivity = 1.0
 accel_profile = "flat"
-scroll_wheel_step = 60
+scroll_factor = 2.5
 natural_scroll = false
 left_handed = false
 
