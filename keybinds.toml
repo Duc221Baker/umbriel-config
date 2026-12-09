@@ -83,25 +83,26 @@
 "Mod+Shift+Right" = "column-move-right"
 
 # Consume / Expel
-"Mod+bracketleft" = "window-consume-or-expel-left"
-"Mod+bracketright" = "window-consume-or-expel-right"
-"Mod+Comma" = "window-consume-from-right"
-"Mod+Period" = "window-consume-or-expel-right"
+# "Mod+bracketleft" = "window-consume-or-expel-left"
+# "Mod+bracketright" = "window-consume-or-expel-right"
+# "Mod+Comma" = "window-consume-from-right"
+# "Mod+Period" = "window-consume-or-expel-right"
 
 # Mouse Wheel
-"Mod+WheelUp" = { action = "window-focus-left", cooldown_ms = 150 }
-"Mod+WheelDown" = { action = "window-focus-right", cooldown_ms = 150 }
+# "Mod+WheelUp" = { action = "window-focus-left", cooldown_ms = 150 }
+# "Mod+WheelDown" = { action = "window-focus-right", cooldown_ms = 150 }
 
 # ==============================================================================
 # Window state and layout
 "Mod+Shift+V" = { action = "window-toggle-floating", repeat = false }
 "Mod+Ctrl+V" = { action = "window-focus-switch-floating", repeat = false }
+"Mod+P" = { action = "window-toggle-pinned", repeat = false }
 
 "Mod+F" = { action = "window-toggle-maximize", repeat = false }
 "Mod+Shift+F" = { action = "window-toggle-fullscreen", repeat = false }
 
-"Mod+R" = "window-cycle-primary-extent"
-"Mod+Shift+R" = "window-cycle-primary-extent-back"
+# "Mod+R" = "window-cycle-primary-extent"
+$ "Mod+Shift+R" = "window-cycle-primary-extent-back"
 "Mod+Minus" = "window-modify-primary-extent -0.05"
 "Mod+Equal" = "window-modify-primary-extent +0.05"
 
