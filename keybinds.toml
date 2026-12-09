@@ -102,7 +102,7 @@
 "Mod+Shift+F" = { action = "window-toggle-fullscreen", repeat = false }
 
 # "Mod+R" = "window-cycle-primary-extent"
-$ "Mod+Shift+R" = "window-cycle-primary-extent-back"
+# "Mod+Shift+R" = "window-cycle-primary-extent-back"
 "Mod+Minus" = "window-modify-primary-extent -0.05"
 "Mod+Equal" = "window-modify-primary-extent +0.05"
 
